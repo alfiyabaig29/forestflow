@@ -1,0 +1,17 @@
+{
+  "name": "forestflow",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "install-client": "cd client && npm install",
+    "install-server": "cd server && npm install",
+    "dev": "concurrently \"npm run dev --prefix server\" \"npm run dev --prefix client\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.0"
+  },
+  "dependencies": {
+    "framer-motion": "^12.38.0",
+    "socket.io-client": "^4.8.3"
+  }
+}
